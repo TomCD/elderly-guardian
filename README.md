@@ -16,6 +16,12 @@
   <a href="#许可证">许可证</a>
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/version-1.2.0-blue.svg" alt="Version">
+  <img src="https://img.shields.io/badge/platform-Android%20%7C%20iOS-green.svg" alt="Platform">
+  <img src="https://img.shields.io/badge/license-MIT-orange.svg" alt="License">
+</p>
+
 ---
 
 ## 功能特性
@@ -28,6 +34,41 @@
 - **微信消息** - 检测可疑内容和链接
 - **电话** - 来电识别和风险提示
 - **链接/二维码** - 安全检测和风险预警
+
+### 🆘 紧急求助 (v1.2 新增)
+
+一键SOS，快速求助：
+
+- **电源键触发** - 连续按5次电源键
+- **屏幕按钮** - 首页大按钮一键求助
+- **语音触发** - 说"救命"自动求助
+- **摇一摇** - 剧烈摇晃触发
+
+### 📍 防走失定位 (v1.2 新增)
+
+GPS定位 + 电子围栏：
+
+- **实时定位** - 每5分钟更新位置
+- **电子围栏** - 离开安全区域自动提醒
+- **危险区域** - 进入危险区域立即报警
+- **位置历史** - 保留30天轨迹
+
+### 💊 健康提醒 (v1.2 新增)
+
+贴心健康管理：
+
+- **吃药提醒** - 到点语音播报提醒
+- **复诊提醒** - 提前3天、1天提醒
+- **未确认通知** - 30分钟未确认通知子女
+
+### 👴 简易模式 (v1.2 新增)
+
+专为老年人设计：
+
+- **大字体** - 字号放大150%
+- **语音播报** - 来电、短信语音朗读
+- **大按钮** - 易于点击操作
+- **简化菜单** - 只保留核心功能
 
 ### 💳 自动续费管理
 
@@ -68,6 +109,11 @@
 │  │  模块       │  │  模块       │  │  模块       │        │
 │  └──────┬──────┘  └──────┬──────┘  └──────┬──────┘        │
 │         │                │                │                │
+│  ┌──────┴──────┐  ┌──────┴──────┐  ┌──────┴──────┐        │
+│  │  紧急求助    │  │  防走失定位  │  │  健康提醒    │        │
+│  │  模块       │  │  模块       │  │  模块       │        │
+│  └──────┬──────┘  └──────┬──────┘  └──────┬──────┘        │
+│         │                │                │                │
 │         ▼                ▼                ▼                │
 │  ┌────────────────────────────────────────────────────┐    │
 │  │              风险数据库（知识库）                     │    │
@@ -95,7 +141,10 @@ elderly-guardian/
 ├── references/              # 参考文档
 │   ├── fraud-database.md    # 诈骗数据库结构
 │   ├── unsubscribe-guide.md # 解约指引
-│   └── api-spec.md          # API规范
+│   ├── api-spec.md          # API规范
+│   ├── config-example.md    # 配置文件示例
+│   ├── user-manual.md       # 用户手册
+│   └── faq.md               # 常见问题解答
 ├── scripts/                 # 脚本工具
 │   ├── risk-analyzer.py     # 风险分析脚本
 │   └── data-sync.py         # 数据同步脚本
@@ -116,7 +165,7 @@ elderly-guardian/
 
 ```bash
 # 克隆仓库
-git clone https://github.com/your-username/elderly-guardian.git
+git clone https://github.com/TomCD/elderly-guardian.git
 
 # 进入目录
 cd elderly-guardian
@@ -184,13 +233,16 @@ python scripts/data-sync.py
 
 ## 版本规划
 
-### v1.0 基础版
-- [x] 短信诈骗识别
-- [x] 链接/二维码安全检测
-- [x] 基础风险数据库
-- [x] 子女短信通知
+### v1.2 增强版 (当前版本)
+- [x] 紧急求助功能（一键SOS）
+- [x] 防走失定位（GPS + 电子围栏）
+- [x] 健康提醒模块
+- [x] 简易模式（大字体、语音播报）
+- [x] 配置文件示例
+- [x] 用户手册文档
+- [x] 常见问题解答
 
-### v1.5 增强版
+### v1.5 进阶版
 - [ ] 微信消息监控
 - [ ] 电话来电识别
 - [ ] 自动续费管理
@@ -212,8 +264,8 @@ python scripts/data-sync.py
 
 ## 联系方式
 
-- 提交 Issue: [GitHub Issues](https://github.com/your-username/elderly-guardian/issues)
-- 功能建议: [GitHub Discussions](https://github.com/your-username/elderly-guardian/discussions)
+- 提交 Issue: [GitHub Issues](https://github.com/TomCD/elderly-guardian/issues)
+- 功能建议: [GitHub Discussions](https://github.com/TomCD/elderly-guardian/discussions)
 
 ---
 
